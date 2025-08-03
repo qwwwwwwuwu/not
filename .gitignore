@@ -1,0 +1,17 @@
+# Docker
+docker-compose.override.yml
+.env
+.env.*
+**/data/
+**/logs/
+*.tar.gz
+
+# Python
+__pycache__/
+*.py[cod]
+*.sqlite3
+myvenv/
+
+# IDE
+.idea/
+.vscode/
